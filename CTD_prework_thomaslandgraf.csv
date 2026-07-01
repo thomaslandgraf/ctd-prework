@@ -1,0 +1,16 @@
+Name,Thomas De Menezes Landgraf,,,,,,,
+Description,This data shows the monthly and average temperatures for different cities in the US.,,,,,,,
+,,,,,,,,
+City,Month,Season,Average High (F),Average Low (F),Average Precip. (in),,City,Year Average High
+"Raleigh, NC",January,Winter,50,30,3.4,,"Raleigh, NC",70.5
+"Raleigh, NC",April,Spring,70,47,3.2,,"Seattle, WA",60.25
+"Raleigh, NC",July,Summer,90,69,4.5,,"Phoenix, AZ",88.25
+"Raleigh, NC",October,Fall,72,49,3.1,,,
+"Seattle, WA",January,Winter,47,36,5.6,,"Students, Add:",
+"Seattle, WA",April,Spring,58,43,3.5,,Chart below the data,
+"Seattle, WA",July,Summer,77,57,0.6,,,
+"Seattle, WA",October,Fall,59,45,3.5,,,
+"Phoenix, AZ",January,Winter,67,44,0.8,,,
+"Phoenix, AZ",April,Spring,88,61,0.3,,,
+"Phoenix, AZ",July,Summer,106,83,1.0,,,
+"Phoenix, AZ",October,Fall,92,65,0.6,,,
